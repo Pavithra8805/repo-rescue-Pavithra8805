@@ -9,8 +9,15 @@ A small Node.js HTTP API for reading campus club notices.
 
 ## Set up
 
-Clone the repository and change into its directory. This project has no external
-dependencies, so an install step is not required.
+Clone the repository and change into its directory:
+
+```sh
+git clone <repository-url>
+cd <repository-directory>
+```
+
+Replace the placeholders with this repository's URL and directory name. This
+project has no external dependencies, so an install step is not required.
 
 ## Run
 
